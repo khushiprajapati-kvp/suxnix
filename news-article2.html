@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read the latest Suxnix news and wellness articles.">
+  <title>Blog Article | Suxnix</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --green: #0fa04f;
+      --dark: #17231b;
+      --muted: #737b75;
+      --line: #e8eee9;
+      --soft: #f5faf6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      color: #333;
+      font-family: "Roboto", Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(24px, 7.5vw, 140px);
+      height: 86px;
+      border-bottom: 1px solid #f3f3f3;
+      background-color: #fff;
+    }
+
+    .site-logo img {
+      display: block;
+      width: 160px;
+      max-width: 100%;
+    }
+
+    .site-nav {
+      display: flex;
+      gap: clamp(22px, 3vw, 58px);
+      list-style: none;
+    }
+
+    .site-nav a {
+      text-decoration: none;
+      color: #777;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: normal;
+      transition: color 0.3s;
+    }
+
+    .site-nav a:hover {
+      color: #008060;
+    }
+
+    .header-icons {
+      display: flex;
+      align-items: center;
+      gap: 44px;
+    }
+
+    .cart-icon {
+      position: relative;
+      cursor: pointer;
+    }
+
+    .cart-icon svg {
+      display: block;
+      width: 28px;
+      height: 28px;
+      color: #333;
+    }
+
+    .search-icon {
+      cursor: pointer;
+    }
+
+    .search-icon svg {
+      display: block;
+      width: 30px;
+      height: 30px;
+      color: #333;
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -4px;
+      right: -9px;
+      display: flex;
+      width: 20px;
+      height: 20px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background-color: #ffa52b;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .grid-btn {
+      display: flex;
+      width: 60px;
+      height: 60px;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      border-radius: 50%;
+      background-color: #0fa04f;
+      cursor: pointer;
+    }
+
+    .grid-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: #fff;
+    }
+
+    .page-hero {
+      position: relative;
+      display: grid;
+      min-height: 500px;
+      overflow: hidden;
+      place-items: center;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.76), rgba(0, 0, 0, 0.76)),
+        url("blog_thumb02.avif") center 42% / cover no-repeat;
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      padding: 50px 20px 70px;
+    }
+
+    .hero-content h1 {
+      color: #fff;
+      font: 700 clamp(42px, 4vw, 64px)/1.1 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .hero-breadcrumb {
+      margin-top: 16px;
+      color: #fff;
+      font-size: 18px;
+    }
+
+    .hero-breadcrumb a {
+      color: #fff;
+    }
+
+    .hero-breadcrumb span {
+      padding: 0 12px;
+    }
+
+    .hero-rough-edge {
+      position: absolute;
+      right: -2%;
+      bottom: -1px;
+      left: -2%;
+      height: 33px;
+      background: #fff;
+      clip-path: polygon(0 42%, 4% 52%, 8% 30%, 12% 48%, 17% 25%, 22% 55%, 27% 38%, 31% 52%, 36% 24%, 40% 50%, 45% 34%, 50% 52%, 55% 26%, 60% 48%, 64% 30%, 69% 53%, 74% 27%, 79% 49%, 83% 32%, 88% 55%, 93% 28%, 97% 48%, 100% 30%, 100% 100%, 0 100%);
+    }
+
+    .hero-leaf {
+      position: absolute;
+      z-index: 1;
+      bottom: 4px;
+      width: 140px;
+      height: 140px;
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-leaf-left {
+      left: -25px;
+      width: 180px;
+      height: 160px;
+      background: url("video_shape01.avif") center / contain no-repeat;
+      transform: rotate(-24deg);
+    }
+
+    .hero-leaf-right {
+      right: -25px;
+      width: 150px;
+      height: 220px;
+      background: url("video_shape02.avif") center / contain no-repeat;
+      transform: scaleX(-1) rotate(-24deg);
+    }
+
+    .page-layout {
+      display: grid;
+      width: min(1212px, calc(100% - 40px));
+      grid-template-columns: minmax(0, 800px) minmax(300px, 366px);
+      gap: 47px;
+      margin: 64px auto 80px;
+    }
+
+    .article-image {
+      display: block;
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+    }
+
+    .page-layout > article {
+      border: 1px solid var(--line);
+    }
+
+    .article-content {
+      padding: 39px 40px 80px;
+      background: #fff;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+
+    .tags a {
+      display: inline-block;
+      padding: 5px 18px;
+      background: var(--green);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: capitalize;
+    }
+
+    .related-tags a {
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .article-title {
+      color: var(--dark);
+      font: 700 clamp(25px, 2.4vw, 36px)/1.25 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .article-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin: 16px 0 22px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .article-meta span,
+    .article-meta a,
+    .article-meta time {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .article-meta i {
+      color: var(--green);
+      font-size: 14px;
+    }
+
+    .article-body p {
+      margin: 0 0 19px;
+      color: #626a64;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .article-body h2 {
+      margin: 28px 0 12px;
+      color: var(--dark);
+      font: 600 25px/1.3 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .article-body img {
+      display: block;
+      width: 100%;
+      max-height: 420px;
+      margin: 28px 0;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .article-body ul {
+      margin: 0 0 22px 22px;
+      color: #626a64;
+    }
+
+    .article-body li {
+      margin-bottom: 8px;
+    }
+
+    .article-body .details-section {
+      margin-bottom: 25px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .article-body .details-section:last-of-type {
+      border-bottom: 0;
+    }
+
+    .article-body .check-list {
+      margin-left: 0;
+      list-style: none;
+    }
+
+    .article-body .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .article-body .check-list i {
+      margin-top: 5px;
+      color: var(--green);
+    }
+
+    .article-body blockquote {
+      display: flex;
+      min-height: 250px;
+      flex-direction: column;
+      justify-content: center;
+      margin: 28px 0;
+      padding: 38px 44px;
+      background: var(--green);
+      color: #fff;
+      font: italic 600 28px/1.6 "Oswald", sans-serif;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .article-body blockquote span {
+      display: block;
+      margin-bottom: 12px;
+      color: #fff;
+      font: italic 600 14px/1.4 "Oswald", sans-serif;
+    }
+
+    .article-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: 30px;
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .article-bottom h3,
+    .sidebar h2 {
+      margin-bottom: 10px;
+      color: var(--dark);
+      font: 600 20px "Oswald", sans-serif;
+    }
+
+    .article-bottom h3 {
+      margin-bottom: 14px;
+      font-size: 17px;
+      text-transform: uppercase;
+    }
+
+    .sidebar h2 {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 22px;
+      text-transform: uppercase;
+    }
+
+    .sidebar h2::before {
+      width: 2px;
+      height: 19px;
+      background: var(--green);
+      content: "";
+    }
+
+    .related-tags,
+    .share-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .related-tags {
+      max-width: 250px;
+    }
+
+    .related-tags a {
+      padding: 10px 16px;
+      background: #f4f4f4;
+      color: #252525;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .share-links a {
+      display: grid;
+      width: 22px;
+      height: 22px;
+      place-items: center;
+      color: #b6c0c9;
+    }
+
+    .share-links i {
+      font-size: 14px;
+    }
+
+    .share-links a:hover {
+      color: var(--green);
+    }
+
+    .post-navigation {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      margin-top: 34px;
+      padding: 36px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .previous-post,
+    .next-post {
+      display: block;
+      max-width: 250px;
+    }
+
+    .next-post {
+      margin-left: auto;
+      text-align: right;
+    }
+
+    .previous-post span,
+    .next-post span {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--green);
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .previous-post strong,
+    .next-post strong {
+      display: block;
+      color: var(--dark);
+      font: 600 20px/1.25 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .previous-post:hover strong,
+    .next-post:hover strong {
+      color: var(--green);
+    }
+
+    .related-posts-title {
+      margin: 40px 0 22px;
+      color: var(--dark);
+      font: 600 22px/1.25 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .author-card {
+      min-height: 147px;
+      padding: 38px;
+      background: #f7f7f7;
+    }
+
+    .author-card span {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .author-card h3 {
+      color: var(--dark);
+      font: 600 24px/1.2 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .sidebar section {
+      margin-bottom: 38px;
+      padding: 26px 28px;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      background: #fff;
+    }
+
+    .about-card {
+      text-align: center;
+    }
+
+    .about-card h2 {
+      text-align: left;
+    }
+
+    .about-card img {
+      width: 130px;
+      height: 130px;
+      margin: 0 auto 17px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .about-card h3 {
+      margin-bottom: 7px;
+      color: var(--dark);
+      font: 600 17px "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .about-card p,
+    .sidebar p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .about-card p {
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .about-social {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 19px;
+    }
+
+    .about-social a {
+      display: grid;
+      min-width: 14px;
+      height: 16px;
+      place-items: center;
+      color: #cbd1ce;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .about-social i {
+      font-size: 14px;
+    }
+
+    .about-social a:hover {
+      color: var(--green);
+    }
+
+    .sidebar-search {
+      display: flex;
+      min-height: 56px;
+      background: #f7f7f7;
+    }
+
+    .sidebar-search input {
+      width: 100%;
+      min-width: 0;
+      padding: 0 18px;
+      border: 0;
+      outline-color: var(--green);
+      background: transparent;
+      color: #333;
+      font: 13px "Roboto", Arial, sans-serif;
+    }
+
+    .sidebar-search button {
+      display: grid;
+      width: 57px;
+      flex: 0 0 57px;
+      place-items: center;
+      border: 0;
+      background: var(--green);
+      color: #fff;
+    }
+
+    .sidebar-search i {
+      font-size: 18px;
+    }
+
+    .feed {
+      display: grid;
+      grid-template-columns: 74px 1fr;
+      gap: 12px;
+      align-items: center;
+      margin-top: 15px;
+    }
+
+    .feed img {
+      width: 74px;
+      height: 62px;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+
+    .feed a {
+      color: var(--dark);
+      font: 600 15px/1.35 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .feed a:hover {
+      color: var(--green);
+    }
+
+    .feed time {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .sidebar-categories {
+      list-style: none;
+    }
+
+    .sidebar-categories li + li {
+      margin-top: 10px;
+    }
+
+    .sidebar-categories a {
+      display: flex;
+      min-height: 52px;
+      align-items: center;
+      justify-content: space-between;
+      padding-left: 29px;
+      background: #f4f4f4;
+      color: #171717;
+      font-size: 14px;
+      font-weight: 700;
+      transition: color 0.2s ease;
+    }
+
+    .sidebar-categories a span {
+      display: grid;
+      width: 50px;
+      min-height: 52px;
+      flex: 0 0 50px;
+      place-items: center;
+      background: var(--green);
+      color: #fff;
+    }
+
+    .sidebar-categories a:hover {
+      color: var(--green);
+    }
+
+    .sidebar-social {
+      display: flex;
+      gap: 8px;
+    }
+
+    .sidebar-social a {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      background: #f4f4f4;
+      color: #333;
+      font-size: 14px;
+    }
+
+    .sidebar-social a:nth-child(4) {
+      background: var(--green);
+      color: #fff;
+    }
+
+    .sidebar-social a:hover {
+      background: var(--green);
+      color: #fff;
+    }
+
+    .twitter-feed {
+      display: grid;
+      grid-template-columns: 20px 1fr;
+      gap: 12px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .twitter-feed:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .twitter-feed > i {
+      margin-top: 4px;
+      color: #35ace1;
+    }
+
+    .twitter-feed p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .twitter-feed p a {
+      color: #f0a229;
+    }
+
+    .twitter-feed time {
+      display: block;
+      margin-top: 10px;
+      color: var(--dark);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .instagram-footer-strip {
+      position: relative;
+      z-index: 1;
+      margin-bottom: -70px;
+      padding: 40px 24px 0;
+      background: linear-gradient(to bottom, #fff 0, #fff 70%, #090909 70%, #090909 100%);
+    }
+
+    .instagram-footer-grid {
+      width: min(1116px, 100%);
+      overflow: hidden;
+      margin: 0 auto;
+    }
+
+    .instagram-footer-track {
+      display: flex;
+      width: max-content;
+      animation: instagram-scroll 28s linear infinite;
+    }
+
+    .instagram-footer-track > div {
+      display: flex;
+      flex: 0 0 auto;
+    }
+
+    .instagram-footer-grid a {
+      display: block;
+      flex: 0 0 186px;
+      overflow: hidden;
+      aspect-ratio: 1;
+    }
+
+    .instagram-footer-grid img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+
+    .instagram-footer-grid a:hover img {
+      transform: scale(1.06);
+    }
+
+    .instagram-footer-grid:hover .instagram-footer-track,
+    .instagram-footer-grid:focus-within .instagram-footer-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes instagram-scroll {
+      to {
+        transform: translateX(-930px);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .instagram-footer-track {
+        animation: none;
+      }
+    }
+
+    .comment-count {
+      margin: 40px 0 30px;
+      color: var(--dark);
+      font: 600 22px/1.2 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .comments {
+      margin-top: 0;
+    }
+
+    .comments h3 {
+      margin-bottom: 28px;
+      color: var(--dark);
+      font: 600 22px/1.2 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .comment-form {
+      padding: 48px;
+      background: #f4f4f4;
+    }
+
+    .comment-field {
+      display: block;
+      position: relative;
+      margin-bottom: 16px;
+      background: #fff;
+    }
+
+    .comment-field input,
+    .comment-field textarea {
+      display: block;
+      width: 100%;
+      padding: 0 56px 0 24px;
+      border: 0;
+      outline-color: var(--green);
+      background: #fff;
+      color: var(--dark);
+      font: 13px/1.5 "Roboto", Arial, sans-serif;
+    }
+
+    .comment-field input {
+      height: 56px;
+    }
+
+    .comment-field textarea {
+      min-height: 128px;
+      padding-top: 18px;
+      padding-bottom: 18px;
+      resize: vertical;
+    }
+
+    .comment-field > i {
+      position: absolute;
+      top: 50%;
+      right: 24px;
+      color: #777;
+      font-size: 13px;
+      pointer-events: none;
+      transform: translateY(-50%);
+    }
+
+    .comment-submit {
+      display: inline-flex;
+      min-height: 54px;
+      align-items: center;
+      gap: 10px;
+      padding: 0 28px;
+      border: 0;
+      background: var(--green);
+      color: #fff;
+      font: 700 13px "Roboto", Arial, sans-serif;
+      cursor: pointer;
+    }
+
+    .comment-submit:hover {
+      background: #0c8d45;
+    }
+
+    .site-footer {
+      position: relative;
+      overflow: hidden;
+      background: #090909;
+      color: #aaa;
+    }
+
+    .footer-leaf {
+      position: absolute;
+      top: 150px;
+      width: 190px;
+      height: 210px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain;
+      opacity: 0.85;
+      pointer-events: none;
+    }
+
+    .footer-leaf-left {
+      left: -100px;
+      background-image: url("footer_shape01.avif");
+    }
+
+    .footer-leaf-right {
+      right: -100px;
+      background-image: url("footer_shape02.avif");
+    }
+
+    .footer-top,
+    .footer-bottom {
+      position: relative;
+      z-index: 1;
+      width: min(1092px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.45fr 0.5fr 0.6fr 1.65fr;
+      gap: 48px;
+      padding: 145px 0 68px;
+    }
+
+    .footer-brand img {
+      display: block;
+      width: 135px;
+      height: auto;
+      margin-bottom: 22px;
+    }
+
+    .footer-brand p {
+      max-width: 270px;
+      margin-bottom: 24px;
+      color: #aaa;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 8px;
+    }
+
+    .footer-socials a {
+      display: grid;
+      width: 36px;
+      height: 36px;
+      place-items: center;
+      border-radius: 50%;
+      background: #1b1b1b;
+      color: #fff;
+      font-size: 14px;
+      transition: background 0.2s ease;
+    }
+
+    .footer-socials a:hover {
+      background: var(--green);
+    }
+
+    .footer-col h2,
+    .footer-contact h2 {
+      margin-bottom: 18px;
+      color: #fff;
+      font: 600 18px/1.2 "Oswald", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col li {
+      margin-bottom: 8px;
+    }
+
+    .footer-col a {
+      color: #aaa;
+      font-size: 14px;
+      transition: color 0.2s ease;
+    }
+
+    .footer-col a:hover {
+      color: var(--green);
+    }
+
+    .footer-contact address {
+      margin-bottom: 18px;
+      color: #aaa;
+      font-size: 14px;
+      font-style: normal;
+      line-height: 1.6;
+    }
+
+    .footer-contact ul {
+      display: grid;
+      gap: 8px;
+      list-style: none;
+    }
+
+    .footer-contact li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .footer-contact li i {
+      width: 15px;
+      color: var(--green);
+    }
+
+    .footer-bottom {
+      display: flex;
+      min-height: 62px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 1px solid #222;
+      color: #ccc;
+      font-size: 14px;
+    }
+
+    .footer-bottom img {
+      display: block;
+      width: 192px;
+      max-width: 45%;
+      height: auto;
+    }
+
+    .scroll-top {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 20;
+      display: grid;
+      width: 48px;
+      height: 48px;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      color: #fff;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .site-header {
+        height: auto;
+        min-height: 70px;
+        padding: 12px 20px;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .site-logo img {
+        width: 145px;
+      }
+
+      .header-icons {
+        gap: 20px;
+      }
+
+      .grid-btn {
+        width: 48px;
+        height: 48px;
+      }
+
+      .site-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+      }
+
+      .site-nav a {
+        font-size: 14px;
+      }
+
+      .page-hero {
+        min-height: 390px;
+      }
+
+      .hero-leaf {
+        width: 100px;
+        height: 100px;
+      }
+
+      .page-layout {
+        grid-template-columns: 1fr;
+        gap: 38px;
+        margin-top: 38px;
+      }
+
+      .article-image {
+        height: auto;
+        aspect-ratio: 16 / 9;
+      }
+
+      .article-content {
+        padding: 28px 20px 50px;
+      }
+
+      .post-navigation {
+        padding: 28px 0;
+      }
+
+      .previous-post strong,
+      .next-post strong {
+        font-size: 19px;
+      }
+
+      .related-posts-title,
+      .comment-count,
+      .comments h3 {
+        font-size: 20px;
+      }
+
+      .author-card {
+        min-height: 120px;
+        padding: 26px;
+      }
+
+      .author-card h3 {
+        font-size: 22px;
+      }
+
+      .comment-form {
+        padding: 20px;
+      }
+
+      .comment-field > i {
+        right: 18px;
+      }
+
+      .footer-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 24px;
+        padding-top: 125px;
+      }
+
+      .footer-brand p {
+        max-width: none;
+      }
+
+      .footer-leaf {
+        width: 125px;
+        height: 150px;
+      }
+
+      .footer-leaf-left {
+        left: -80px;
+      }
+
+      .footer-leaf-right {
+        right: -80px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .instagram-footer-strip {
+        padding-right: 12px;
+        padding-left: 12px;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 18px;
+      }
+
+      .footer-brand,
+      .footer-contact {
+        grid-column: 1 / -1;
+      }
+
+      .footer-bottom {
+        min-height: 76px;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 14px 0;
+        text-align: center;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="index.html" aria-label="Suxnix home">
+      <img src="suxnix_logo.avif" alt="Suxnix">
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#product">Product</a>
+      <a href="index.html#ingredient">Ingredient</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#product">Shop</a>
+      <a href="index.html#news-faq">News</a>
+      <a href="index.html">Contacts</a>
+    </nav>
+    <div class="header-icons">
+      <div class="cart-icon" aria-label="Cart, 0 items">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.4 7h12.8M7 13L5.4 5M9 21a1 1 0 100-2 1 1 0 000 2zm10 0a1 1 0 100-2 1 1 0 000 2z" />
+        </svg>
+        <span class="cart-badge">0</span>
+      </div>
+      <div class="search-icon" aria-label="Search">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" />
+        </svg>
+      </div>
+      <button class="grid-btn" type="button" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1"/>
+          <rect x="14" y="3" width="7" height="7" rx="1"/>
+          <rect x="3" y="14" width="7" height="7" rx="1"/>
+          <rect x="14" y="14" width="7" height="7" rx="1"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero" aria-label="Blog article heading">
+    <div class="hero-content">
+      <h1>Blog Article</h1>
+      <p class="hero-breadcrumb"><a href="index.html">Home</a><span>|</span>Blog Article</p>
+    </div>
+    <span class="hero-leaf hero-leaf-left" aria-hidden="true"></span>
+    <span class="hero-leaf hero-leaf-right" aria-hidden="true"></span>
+    <span class="hero-rough-edge" aria-hidden="true"></span>
+  </section>
+
+  <main class="page-layout">
+    <article>
+      <img class="article-image" src="blog_thumb02.avif" alt="Suxnix news article">
+      <div class="article-content">
+        <div class="tags" aria-label="Article tags">
+          <a href="#related-tags">business</a>
+          <a href="#related-tags">consult</a>
+          <a href="#related-tags">design</a>
+        </div>
+        <h2 class="article-title">Adipisicing elit sed do eiusmod tempor incididunt ut labore et dolore.</h2>
+        <div class="article-meta">
+          <span>
+            <i class="fas fa-eye" aria-hidden="true"></i>
+            232 Views
+          </span>
+          <a href="#comments">
+            <i class="far fa-comments" aria-hidden="true"></i>
+            0 Comments
+          </a>
+          <time datetime="2025-01-16">
+            <i class="far fa-calendar-alt" aria-hidden="true"></i>
+            Jan 16, 2025
+          </time>
+        </div>
+
+        <div class="article-body">
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+
+          <img src="blog_thumb03.avif" alt="Wellness and self-care">
+
+          <section class="details-section">
+            <h2>A cleansing hot shower or bath</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          </section>
+
+          <section class="details-section">
+            <h2>Setting the mood with incense</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          </section>
+
+          <section class="details-section checklist-section">
+            <h2>Setting the mood with incense</h2>
+            <ul class="check-list">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Dunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Tion ullamco laboris nisi ut aliquip ex ea commodo consequat.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Eprehenderit in voluptate velit esse cillum dolore eu fugiat.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Ccaecat cupidatat non proident, sunt in culpa qui officia.</span></li>
+            </ul>
+          </section>
+
+          <blockquote>
+            <span>By Hetmayar</span>
+            Viral dreamcatcher keytar typewriter aesthetic offal umami. Aesthetic polaroid pug pitchfork post-ironic.
+          </blockquote>
+
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium.</p>
+        </div>
+
+        <div class="article-bottom">
+          <div id="related-tags">
+            <h3>Related tags</h3>
+            <div class="related-tags">
+              <a href="#related-tags">business</a>
+              <a href="#related-tags">consult</a>
+              <a href="#related-tags">design</a>
+              <a href="#related-tags">develop</a>
+              <a href="#related-tags">icon</a>
+            </div>
+          </div>
+          <div>
+            <h3>Share post</h3>
+            <div class="share-links">
+              <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+              <a href="https://pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fab fa-pinterest-p" aria-hidden="true"></i></a>
+              <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+              <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+        <nav class="post-navigation" aria-label="Article navigation">
+          <a class="previous-post" href="news-article3.html">
+            <span>Previous</span>
+            <strong>Lorem ipsum dolor sit amet consecte...</strong>
+          </a>
+          <a class="next-post" href="news-article.html">
+            <span>Next</span>
+            <strong>Laboris nisi ut aliquip ex ea...</strong>
+          </a>
+        </nav>
+        <h3 class="related-posts-title">Related Posts</h3>
+        <div class="author-card">
+          <span>Written by</span>
+          <h3>Web Developer</h3>
+        </div>
+        <h3 class="comment-count">0 Comments</h3>
+        <section id="comments" class="comments">
+          <h3>Comments</h3>
+          <div class="comment-form">
+            <label class="comment-field">
+              <textarea aria-label="Message" placeholder="Message"></textarea>
+              <i class="fas fa-pencil-alt" aria-hidden="true"></i>
+            </label>
+            <label class="comment-field">
+              <input type="text" aria-label="Name" placeholder="Name">
+              <i class="far fa-user" aria-hidden="true"></i>
+            </label>
+            <label class="comment-field">
+              <input type="email" aria-label="Email" placeholder="Email">
+              <i class="far fa-envelope" aria-hidden="true"></i>
+            </label>
+            <button class="comment-submit" type="button">
+              <i class="far fa-comments" aria-hidden="true"></i>
+              Post Comment
+            </button>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <aside class="sidebar">
+      <section class="about-card">
+        <h2>About Me</h2>
+        <img src="Blog_article_me.avif" alt="Rosalina D. Willaimson">
+        <h3>Rosalina D. Willaimson</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt ut labore.</p>
+        <div class="about-social" aria-label="Social media">
+          <a href="#" aria-label="Facebook">
+            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <i class="fab fa-twitter" aria-hidden="true"></i>
+          </a>
+          <a href="#" aria-label="Pinterest">
+            <i class="fab fa-pinterest" aria-hidden="true"></i>
+          </a>
+          <a href="#" aria-label="Behance">
+            <i class="fab fa-behance" aria-hidden="true"></i>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <i class="fab fa-youtube" aria-hidden="true"></i>
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Search Objects</h2>
+        <form class="sidebar-search" action="index.html" method="get" role="search">
+          <input type="search" name="q" placeholder="Search your keyword..." aria-label="Search your keyword">
+          <button type="submit" aria-label="Search">
+            <i class="fas fa-search" aria-hidden="true"></i>
+          </button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Popular Feeds</h2>
+        <div class="feed">
+          <img src="blog_thumb03.avif" alt="">
+          <div><a href="news-article.html">Laboris nisi ut aliquip ex ea commodo consequat...</a><time datetime="2025-01-16">January 16, 2025</time></div>
+        </div>
+        <div class="feed">
+          <img src="blog_thumb02.avif" alt="">
+          <div><a href="index.html#news-faq">Adipisicing elit sed do eiusmod tempor...</a><time datetime="2025-01-16">January 16, 2025</time></div>
+        </div>
+        <div class="feed">
+          <img src="blog_thumb01.avif" alt="">
+          <div><a href="index.html#news-faq">Lorem ipsum dolor sit amet consectetur...</a><time datetime="2025-01-16">January 16, 2025</time></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Categories</h2>
+        <ul class="sidebar-categories">
+          <li><a href="index.html#news-faq">Burners<span>0</span></a></li>
+          <li><a href="index.html#news-faq">Fat Burners<span>0</span></a></li>
+          <li><a href="index.html#news-faq">Medicine<span>0</span></a></li>
+          <li><a href="index.html#news-faq">Nutrition<span>0</span></a></li>
+          <li><a href="index.html#news-faq">Protein<span>0</span></a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Never Miss News</h2>
+        <div class="sidebar-social" aria-label="Follow Suxnix">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Behance"><i class="fab fa-behance" aria-hidden="true"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest" aria-hidden="true"></i></a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Twitter Feeds</h2>
+        <div class="twitter-feed">
+          <i class="fab fa-twitter" aria-hidden="true"></i>
+          <div>
+            <p>Rescue - #Gutenberg ready @ wordpress Theme for Creative Bloggers available on @ ThemeForest <a href="#">#</a></p>
+            <time datetime="2024-11-29">November 29, 2024</time>
+          </div>
+        </div>
+        <div class="twitter-feed">
+          <i class="fab fa-twitter" aria-hidden="true"></i>
+          <div>
+            <p>Rescue - #Gutenberg ready @ wordpress Theme for Creative Bloggers available on @ ThemeForest <a href="#">#</a></p>
+            <time datetime="2024-11-29">November 29, 2024</time>
+          </div>
+        </div>
+        <div class="twitter-feed">
+          <i class="fab fa-twitter" aria-hidden="true"></i>
+          <div>
+            <p>Rescue - #Gutenberg ready @ wordpress Theme for Creative Bloggers available on @ ThemeForest <a href="#">#</a></p>
+            <time datetime="2024-11-29">November 29, 2024</time>
+          </div>
+        </div>
+      </section>
+
+    </aside>
+  </main>
+
+  <section class="instagram-footer-strip" aria-label="Instagram photos">
+    <div class="instagram-footer-grid">
+      <div class="instagram-footer-track">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram post 1"><img src="instagram_post01.avif" alt="Fitness training"></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram post 3"><img src="instagram_post03.avif" alt="Gym workout"></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram post 4"><img src="instagram_post04.avif" alt="Strength training"></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram post 5"><img src="instagram_post05_.avif" alt="Rope workout"></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram post 6"><img src="instagram_post06.avif" alt="Gym training"></a>
+        <div aria-hidden="true">
+          <a href="https://www.instagram.com/" tabindex="-1"><img src="instagram_post01.avif" alt=""></a>
+          <a href="https://www.instagram.com/" tabindex="-1"><img src="instagram_post03.avif" alt=""></a>
+          <a href="https://www.instagram.com/" tabindex="-1"><img src="instagram_post04.avif" alt=""></a>
+          <a href="https://www.instagram.com/" tabindex="-1"><img src="instagram_post05_.avif" alt=""></a>
+          <a href="https://www.instagram.com/" tabindex="-1"><img src="instagram_post06.avif" alt=""></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span class="footer-leaf footer-leaf-left" aria-hidden="true"></span>
+    <span class="footer-leaf footer-leaf-right" aria-hidden="true"></span>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="Suxnix home"><img src="white_logo.avif" alt="Suxnix"></a>
+        <p>Making beauty especially relating complot especial common questions tend to recur through posts or queries standards vary orem donor command tei.</p>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          <a href="https://pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fab fa-pinterest-p" aria-hidden="true"></i></a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="About us">
+        <h2>About Us</h2>
+        <ul>
+          <li><a href="index.html#product">Shop</a></li>
+          <li><a href="index.html">Contact</a></li>
+          <li><a href="index.html#news-faq">Blogs</a></li>
+          <li><a href="index.html#product">Product</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Support">
+        <h2>Support</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#news-faq">Blogs</a></li>
+          <li><a href="news-article.html">Blog Post</a></li>
+          <li><a href="index.html">Contact</a></li>
+        </ul>
+      </nav>
+      <section class="footer-contact" aria-labelledby="footer-contact-heading">
+        <h2 id="footer-contact-heading">Contact Us</h2>
+        <address>4140 Parker Rd. Allentown, New Mexico 31134</address>
+        <ul>
+          <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+13165550116">+1 31-6555-0116</a></li>
+          <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:Suxnix@example.com">Suxnix@example.com</a></li>
+          <li><i class="fas fa-globe" aria-hidden="true"></i><a href="https://www.suxnixdomain.com">www.suxnixdomain.com</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2025 Suxnix All Rights Reserved.</p>
+      <img src="footer_pay_images.avif" alt="Payment methods">
+    </div>
+  </footer>
+  <button class="scroll-top" type="button" aria-label="Back to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+</body>
+</html>
