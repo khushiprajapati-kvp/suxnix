@@ -1,0 +1,2493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Suxnix - Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css"/>
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-solid-rounded/css/uicons-solid-rounded.css"/>
+  <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/all.css"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+
+    /* ── HEADER ── */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(24px, 7.5vw, 140px);
+      height: 86px;
+      background-color: #fff;
+      border-bottom: 1px solid #f3f3f3;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-logo img {
+      display: block;
+      width: 160px;
+      max-width: 100%;
+    }
+
+    nav {
+      display: flex;
+      gap: clamp(22px, 3vw, 58px);
+      list-style: none;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #777;
+      font-size: 16px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #008060;
+    }
+
+    .header-icons {
+      display: flex;
+      align-items: center;
+      gap: 44px;
+    }
+
+    .cart-icon {
+      position: relative;
+      cursor: pointer;
+    }
+
+    .cart-icon svg {
+      display: block;
+      width: 28px;
+      height: 28px;
+      color: #333;
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -4px;
+      right: -9px;
+      background-color: #ffa52b;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-icon {
+      cursor: pointer;
+    }
+
+    .search-icon svg {
+      display: block;
+      width: 30px;
+      height: 30px;
+      color: #333;
+    }
+
+    .grid-btn {
+      background-color: #0fa04f;
+      border: none;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .grid-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: #fff;
+    }
+
+    /* ── HERO / BANNER SECTION ── */
+    .banner-area {
+      position: relative;
+      background-color: #ffffff;
+      padding: 30px 0 0;
+      overflow: hidden;
+      text-align: center;
+      width: 100%;
+      min-height: 768px;
+    }
+
+    .banner-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    .banner-content {
+      text-align: center;
+      position: relative;
+      z-index: 3;
+    }
+
+    .banner-caption {
+      font-size: 15px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 600;
+      color: #FAA432;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin: 0 0 20px;
+    }
+
+    .banner-title, .banner-area .title {
+      font-size: 60px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      text-transform: uppercase;
+      line-height: 1.0;
+      margin: 0px 0px 40px;
+    }
+
+    .btn-two {
+      background: #FAA432 none repeat scroll 0 0;
+      border: 3px solid #FFFFFF;
+      border-radius: 50px;
+      color: #FFFFFF;
+      cursor: pointer;
+      display: inline-block;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0;
+      line-height: 1.4;
+      margin-bottom: 0;
+      padding: 12px 35px;
+      text-align: center;
+      text-transform: capitalize;
+      touch-action: manipulation;
+      transition: all .3s ease 0s;
+      vertical-align: middle;
+      white-space: nowrap;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+      text-decoration: none;
+    }
+
+    .banner-content .btn-two {
+      margin-top: 18px;
+      top: 17px;
+    }
+
+    .btn-two:hover {
+      background: #d4891a none repeat scroll 0 0;
+      border-color: #d4891a;
+    }
+
+    /* Images wrap */
+    .banner-images {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      height: 460px;
+      margin-top: 10px;
+    }
+
+    /* Product bottles */
+    .banner-images .main-img {
+      position: relative;
+      z-index: 2;
+      width: 480px;
+      height: 386px;
+      object-fit: contain;
+      margin: 0px 245px 0px 245px;
+    }
+
+    /* Green semicircle background */
+    .banner-images .bg-shape {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 960px;
+      height: 477px;
+      object-fit: contain;
+      z-index: 1;
+    }
+
+    /* 4 corner shape wrappers */
+    .banner-shape {
+      position: absolute;
+      z-index: 4;
+    }
+
+    /* one = top-left leaves */
+    .banner-shape.one {
+      top: 20px;
+      left: -20px;
+      width: 130px;
+    }
+
+    /* two = top-right leaves */
+    .banner-shape.two {
+      top: 20px;
+      right: -20px;
+      width: 130px;
+    }
+
+    /* three = bottom-left powder bowl */
+    .banner-shape.three {
+      bottom: 0;
+      left: 30px;
+      width: 130px;
+    }
+
+    /* four = bottom-right plant bowl */
+    .banner-shape.four {
+      bottom: 0;
+      right: 30px;
+      width: 130px;
+    }
+
+    .banner-shape img {
+      width: 100%;
+      object-fit: contain;
+    }
+
+    /* ── FEATURES SECTION ── */
+    #features {
+      background-color: #1fa535;
+      padding: 80px 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+    }
+
+    .features-left {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 55px 80px;
+      flex: 1;
+    }
+
+    .feature-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Icon wrapper — yellow icon on green circle bg */
+    .feature-item .icon-wrap {
+      position: relative;
+      width: 64px;
+      height: 64px;
+      margin-bottom: 16px;
+    }
+
+    .feature-item .icon-wrap .icon-circle {
+      position: absolute;
+      bottom: 0;
+      left: 10px;
+      width: 36px;
+      height: 36px;
+      background-color: rgba(0,0,0,0.15);
+      border-radius: 50%;
+    }
+
+    .feature-item .icon-wrap svg {
+      position: relative;
+      z-index: 1;
+      width: 52px;
+      height: 52px;
+    }
+
+    .feature-item h4 {
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 800;
+      font-family: 'Roboto', sans-serif;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .feature-item p {
+      color: #FFFFFF;
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 400;
+      line-height: 1.7;
+      max-width: 263px;
+    }
+
+    .features-right {
+      flex: 0 0 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .features-right img {
+      width: 475px;
+      height: 475px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    /* ── PRODUCT SECTION ── */
+    #product {
+      background-color: #fff;
+      padding: 80px 80px;
+      overflow: hidden;
+    }
+
+    /* Featured product row */
+    .product-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 60px 0;
+      border-bottom: 1px solid #eee;
+      position: relative;
+      gap: 20px;
+    }
+
+    .product-row:last-of-type {
+      border-bottom: none;
+    }
+
+    /* Alternate: image right */
+    .product-row.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .product-img-wrap {
+      flex: 0 0 600px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: visible;
+    }
+
+    /* Decorative leaf images */
+    .product-img-wrap .leaf-decor {
+      position: absolute;
+      z-index: 0;
+      transition: transform 0.4s ease;
+    }
+
+    .product-img-wrap .leaf-decor.leaf-left {
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+      max-width: 180px;
+    }
+
+    .product-img-wrap .leaf-decor.leaf-right {
+      right: -60px;
+      bottom: 10px;
+      max-width: 160px;
+    }
+
+    .product-img-wrap:hover .leaf-decor.leaf-left {
+      transform: translateY(-50%) translateX(-20px);
+    }
+
+    .product-img-wrap:hover .leaf-decor.leaf-right {
+      transform: translateX(20px);
+    }
+
+    /* Dotted background circle */
+    .product-img-wrap::before {
+      content: '';
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background-image: radial-gradient(circle, #d4e8d4 1px, transparent 1px);
+      background-size: 12px 12px;
+      z-index: 0;
+    }
+
+    .product-img-wrap img {
+      position: relative;
+      z-index: 1;
+      max-width: 420px;
+      max-height: 440px;
+      object-fit: contain;
+      filter: drop-shadow(0 10px 30px rgba(0,0,0,0.1));
+    }
+
+    /* Decorative circle behind text */
+    .product-circle {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background-color: rgba(31,165,53,0.15);
+      left: -20px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 0;
+    }
+
+    .product-info {
+      flex: 0 0 600px;
+      padding: 0 10px;
+      position: relative;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .product-row.reverse .product-info {
+      padding-left: 74px;
+    }
+
+    .product-info h2 {
+      font-size: 50px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      line-height: 1.1;
+      text-align: left;
+    }
+
+    .product-info .product-strength {
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      margin-bottom: 12px;
+      margin: 0px 0px 24px;
+      text-align: left;
+    }
+
+
+    .product-info .product-desc {
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+      color: #777777;
+      line-height: 1.7;
+      margin-bottom: 28px;
+      max-width: 360px;
+      margin:0px 0px 15px;
+      text-align: left;
+    }
+
+    .product-info .product-desc .desc-highlight {
+      color: #5c8f73;
+      font-weight: 500;
+    }
+
+    .product-info .product-actions {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .btn-shop {
+      background-color: #1fa535;
+      color: #fff;
+      border: none;
+      padding: 19px 50px;
+      border-radius: 30px;
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn-shop:hover {
+      background-color: #167a28;
+    }
+
+    .btn-shop.orange {
+      background-color: #f5a623;
+    }
+
+    .btn-shop.orange:hover {
+      background-color: #d4891a;
+    }
+
+    .product-price {
+      font-size: 22px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+
+    .product-price .old-price {
+      font-size: 16px;
+      color: #f5a623;
+      text-decoration: line-through;
+      margin-left: 10px;
+      font-weight: 400;
+    }
+
+    /* Product cards grid */
+    .product-cards {
+      display: grid;
+      width: min(100%, 1290px);
+      margin: 165px auto 0;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      position: relative;
+      background: #fff;
+      border: 1px solid #f4f4f4;
+      border-radius: 2px;
+      padding: 141px 40px 39px;
+      min-height: 372px;
+      text-align: left;
+      box-shadow: 0 12px 30px rgba(34, 50, 64, 0.07);
+    }
+
+    .product-card .card-img-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      width: 205px;
+      height: 208px;
+      margin: 0;
+      position: absolute;
+      top: -105px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+    }
+
+    .shop-thumb-shape{
+      position: absolute;
+      width:100%;
+      height:103px;
+      left:0px;
+      bottom: -11px;
+      background:#a3d86d;
+      border-radius: 0 0 50% 50% / 0 0 100% 100%;
+      z-index: -1;
+    }
+
+    .product-card .card-img-wrap::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 103px;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 0 0 50% 50% / 0 0 100% 100%;
+      z-index: 0;
+    }
+
+    .product-card:nth-child(1) .card-img-wrap::before { background-color: #dedede; }
+    .product-card:nth-child(2) .card-img-wrap::before { background-color: #9ed76c; }
+    .product-card:nth-child(3) .card-img-wrap::before { background-color: #9c64a8; }
+    .product-card:nth-child(4) .card-img-wrap::before { background-color: #1fa0c8; }
+
+    .product-card .card-img-wrap img {
+      position: relative;
+      z-index: 1;
+      max-height: 190px;
+      object-fit: contain;
+    }
+
+    .product-card h4 {
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 700;
+      color: #777777;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .product-card .card-price {
+      font-size: 22px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      margin: 0 0 22px;
+    }
+
+    .product-card .card-price:first-of-type {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+
+    .product-card .card-price:nth-of-type(2) {
+      margin-bottom: 15px;
+    }
+
+    .product-card .card-rating {
+      color: #f5a623;
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+      margin-bottom: 32px;
+    }
+
+    .product-card .card-rating span {
+      color: #777777;
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    .product-card .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-cart {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: #0D9B4D;
+      border: none;
+      color: #FFFFFF;
+      font-size: 20px;
+      font-family: 'Roboto', sans-serif;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s;
+    }
+
+    .btn-cart:hover {
+      background-color: #f5a623;
+    }
+
+    .btn-buynow {
+      background-color: #f5a623;
+      color: #fff;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: background-color 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .product-card:hover .btn-buynow {
+      opacity: 1;
+      transform: translateY(0);
+      background-color: #f5a623;
+    }
+
+    .btn-buynow:hover {
+      background-color: #1fa535 !important;
+    }
+
+    /* ── INGREDIENT SECTION ── */
+    #ingredient {
+      background-color: #fff;
+      padding: 80px 80px;
+      display: flex;
+      align-items: center;
+      gap: 80px;
+    }
+
+    .ingredient-left {
+      flex: 0 0 420px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ingredient-left .ing-shape {
+      position: absolute;
+      width: 263px;
+      height: 306px;
+      bottom: -40px;
+      left: -100px;
+      z-index: 0;
+      object-fit: contain;
+    }
+
+    .ingredient-left .ing-main {
+      position: relative;
+      z-index: 1;
+      width: 359.99px;
+      height: 523.63px;
+      object-fit: contain;
+    }
+
+    .ingredient-right {
+      flex: 1;
+    }
+
+    .ingredient-subtitle {
+      font-size: 13px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 600;
+      color: #f5a623;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .ingredient-right h2 {
+      font-size: 42px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      text-transform: uppercase;
+      margin-bottom: 40px;
+    }
+
+    .ingredient-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px 40px;
+    }
+
+    .ingredient-item {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .ingredient-hex {
+      width: 88px;
+      height: 100px;
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+      overflow: hidden;
+      margin: 0px 0px;
+    }
+
+    .ingredient-hex img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .ingredient-item h4 {
+      font-size: 20px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-left: 3px solid #f5a623;
+      padding: 0px 0px 0px 11px;
+      margin: 0px 0px 15px;
+    }
+
+    .ingredient-item p {
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+      color: #777777;
+      line-height: 1.7;
+      max-width: 280px;
+      margin: 0;
+    }
+
+    .ingredient-item p .ing-highlight {
+      color: #1fa535;
+    }
+
+    /* ── FORMULA SECTION ── */
+    #formula {
+      background-color: #fff;
+      padding: 140px 40px;
+    }
+
+    .formula-container {
+      max-width: 1124px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .formula-subtitle {
+      margin-bottom: 12px;
+      color: #69b521;
+      font-family: 'Roboto', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .formula-content h2 {
+      max-width: 410px;
+      margin-bottom: 24px;
+      color: #222;
+      font-family: 'Oswald', sans-serif;
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+
+    .formula-button {
+      display: inline-block;
+      padding: 16px 30px;
+      border-radius: 30px;
+      background: linear-gradient(110deg, #91c21d, #57ad20);
+      box-shadow: 0 8px 16px rgba(104, 173, 31, 0.3);
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .formula-image {
+      display: block;
+      width: 100%;
+      max-width: 560px;
+      max-height: 430px;
+      justify-self: end;
+      object-fit: contain;
+    }
+
+    /* ── PRICING SECTION ── */
+    #pricing {
+      background-color: #f5f5f5;
+      padding: 0 40px 80px;
+      text-align: center;
+    }
+
+    #pricing h2 {
+      font-size: 42px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      text-transform: uppercase;
+      margin: 0 0 33px;
+      letter-spacing: 1px;
+    }
+
+    .pricing-cards {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 24px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .pricing-card-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      width: 334px;
+    }
+
+    .pricing-badge-slot {
+      height: 40px;
+      display: block;
+    }
+
+    .pricing-subtitle {
+      font-size: 15px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 600;
+      color: #FAA432;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0px 0px 15px;
+    }
+
+    .pricing-card {
+      flex: 1;
+      background: #FFFFFF;
+      border: 1px solid #FFFFFF;
+      border-radius: 10px;
+      padding: 35px 38px 45px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+      color: #777777;
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+      transition: .3s linear;
+      box-sizing: border-box;
+    }
+
+    .pricing-card:hover {
+      border-color: #1fa535;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    }
+
+    .pricing-card.popular {
+      border-color: #e8e8e8;
+    }
+
+    .pricing-card.best {
+      border-color: #FAA432;
+    }
+
+    .pricing-badge {
+      display: block;
+      width: 100%;
+      padding: 6px 12px;
+      border-radius: 5px;
+      font-size: 15px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-align: center;
+      height: 32px;
+      box-sizing: border-box;
+      line-height: 20px;
+      margin-bottom: 8px;
+    }
+
+    .pricing-badge.popular-badge {
+      background-color: #818181;
+      color: #FFFFFF;
+      font-size: 16px;
+      padding: 6px;
+      border-radius: 5px;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: .3s linear;
+    }
+
+    .pricing-badge.best-badge {
+      background-color: #FAA432;
+      color: #FFFFFF;
+      font-size: 16px;
+      padding: 6px;
+      border-radius: 5px;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: .3s linear;
+    }
+
+    .pricing-card .bottle-label {
+      font-size: 20px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 400;
+      color: #222222;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    .pricing-card .brand-name {
+      font-size: 36px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      text-transform: uppercase;
+      line-height: 1;
+      margin: 0px 0px 5px;
+    }
+
+    .pricing-card .bottle-sub {
+      font-size: 13px;
+      font-family: 'Roboto', sans-serif;
+      color: #777777;
+      margin-bottom: 20px;
+    }
+
+    .pricing-card .pricing-img {
+      width: 180px;
+      height: 180px;
+      object-fit: contain;
+      margin: 0 auto 20px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .pricing-card .price-main {
+      font-size: 42px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      line-height: 1;
+    }
+
+    .price-per {
+      font-size: 12px;
+      font-family: 'Roboto', sans-serif;
+      color: #FAA432;
+      text-align: left;
+      line-height: 1.4;
+    }
+
+    .pricing-card .price-total {
+      font-size: 13px;
+      font-family: 'Roboto', sans-serif;
+      color: #777777;
+      margin-bottom: 4px;
+    }
+
+    .pricing-card .price-save {
+      font-size: 22px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #FAA432;
+      margin-bottom: 4px;
+    }
+
+    .pricing-card .price-shipping {
+      font-size: 13px;
+      font-family: 'Roboto', sans-serif;
+      color: #FAA432;
+      margin-bottom: 20px;
+    }
+
+    .btn-buynow-pricing {
+      background-color: #FAA432;
+      color: #fff;
+      border: none;
+      padding: 14px 0;
+      width: 100%;
+      border-radius: 6px;
+      font-size: 15px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn-buynow-pricing:hover {
+      background-color: #d4891a;
+    }
+
+    .btn-buynow-pricing small {
+      display: block;
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+      margin-top: 3px;
+      opacity: 0.9;
+    }
+
+    /* ── NEWS & FAQ SECTION ── */
+    #news-faq {
+      max-width: 1214px;
+      margin: 0 auto;
+      background-color: #fff;
+      padding: 80px 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(60px, 12.5vw, 216px);
+    }
+
+    /* LEFT: Latest News */
+    .news-col {
+      flex: 1;
+      position: relative;
+    }
+
+    .news-col::before {
+      content: '';
+      position: absolute;
+      width: 560px;
+      height: 560px;
+      border-radius: 50%;
+      background-color: #fafafa;
+      left: -360px;
+      top: 62%;
+      transform: translateY(-50%);
+      z-index: 0;
+    }
+
+    .news-subtitle {
+      font-size: 15px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 600;
+      color: #FAA432;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0px 0px 10px;
+    }
+
+    .news-col h2 {
+      font-size: 42px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      text-transform: uppercase;
+      margin: 0px 0px 30px;
+      line-height: 1.1;
+    }
+
+    .news-item {
+      display: flex;
+      gap: 28px;
+      margin-bottom: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid #eee;
+      position: relative;
+      z-index: 1;
+    }
+
+    .news-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+
+    .news-img {
+      width: 100px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .blog-post-thumb {
+      width: 142px;
+      height: 123px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      background-position: center;
+      background-size: cover;
+    }
+
+    .news-content {
+      flex: 1;
+      min-width: 0;
+      min-height: 123px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .news-topline,
+    .news-bottomline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .news-category {
+      font-size: 14px;
+      font-family: 'Roboto', sans-serif;
+      color: #222;
+      margin: 0;
+    }
+
+    .news-meta {
+      font-size: 14px;
+      font-family: 'Roboto', sans-serif;
+      color: #777;
+      margin: 0;
+      display: flex;
+      gap: 26px;
+      white-space: nowrap;
+    }
+
+    .news-meta i {
+      color: #999;
+      margin-right: 3px;
+    }
+
+    .news-title {
+      font-size: 18px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      margin: 0;
+      line-height: 1.4;
+      text-transform: uppercase;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .news-posted {
+      font-size: 14px;
+      font-family: 'Roboto', sans-serif;
+      color: #777;
+    }
+
+    .news-posted a {
+      color: #FAA432;
+      text-decoration: none;
+    }
+
+    /* RIGHT: FAQ */
+    .faq-col {
+      flex: 1;
+      position: relative;
+    }
+
+    .faq-col::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -108px;
+      width: 1px;
+      background: #f1f1f1;
+    }
+
+    .faq-subtitle {
+      font-size: 15px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 600;
+      color: #FAA432;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0px 0px 10px;
+    }
+
+    .faq-col h2 {
+      font-size: 42px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #222222;
+      text-transform: uppercase;
+      margin: 0px 0px 50px;
+      line-height: 1.1;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid #eee;
+      padding: 23px 0;
+      transition: .3s linear;
+    }
+
+    .faq-item.open {
+      background: #FFFFFF;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 20px 24px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      margin-bottom: 10px;
+    }
+
+    .faq-question {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      gap: 10px;
+    }
+
+    .faq-question span.faq-num {
+      font-size: 16px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      color: #FAA432;
+      flex-shrink: 0;
+    }
+
+    .faq-question span.faq-text {
+      font-size: 16px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      color: #222222;
+      text-transform: uppercase;
+      flex: 1;
+    }
+
+    .faq-question i {
+      color: #666;
+      font-size: 14px;
+      transition: transform 0.3s;
+    }
+
+    .faq-answer {
+      font-size: 15px;
+      font-family: 'Roboto', sans-serif;
+      color: #777777;
+      line-height: 1.8;
+      padding-top: 14px;
+      display: none;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    .faq-item.open .faq-question i {
+      transform: rotate(180deg);
+      color: #FAA432;
+    }
+    footer {
+      background-color: #1a1a1a;
+      color: #ccc;
+      padding: 60px 60px 0 60px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      padding-bottom: 40px;
+    }
+
+    /* Left column */
+    .footer-brand {
+      max-width: 240px;
+    }
+
+    .footer-brand .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand .footer-logo img {
+      width: 40px;
+      height: 40px;
+    }
+
+    .footer-brand .footer-logo-text {
+      font-size: 22px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .footer-brand .footer-logo-text span {
+      color: #2e9e3e;
+    }
+
+    .footer-brand .footer-tagline {
+      font-size: 12px;
+      color: #888;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand p {
+      font-size: 16px;
+      font-family: 'Roboto', sans-serif;
+      color: #FFFFFF;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 10px;
+    }
+
+    .footer-socials a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      background-color: #333;
+      border-radius: 50%;
+      color: #fff;
+      font-size: 14px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .footer-socials a:hover {
+      background-color: #2e9e3e;
+    }
+
+    /* Link columns */
+    .footer-col h4 {
+      color: #FFFFFF;
+      font-size: 20px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 0px 0px 30px;
+    }
+    
+
+    .footer-col ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 12px;
+    }
+
+    .footer-col ul li a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    .footer-col ul li a:hover {
+      color: #2e9e3e;
+    }
+
+    /* Contact column */
+    .footer-contact h4 {
+      color: #FFFFFF;
+      font-size: 20px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 0px 0px 30px;
+    }
+
+    .footer-contact p {
+      font-size: 13px;
+      color: #aaa;
+      margin-bottom: 14px;
+      line-height: 1.6;
+    }
+
+    .footer-contact .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    .footer-contact .contact-item .ci-icon {
+      width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: #1fa535;
+      flex-shrink: 0;
+    }
+
+    .footer-contact .contact-item a {
+      color: #2e9e3e;
+      text-decoration: none;
+    }
+
+    .footer-contact .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* Bottom bar */
+    .footer-bottom {
+      border-top: 1px solid #333;
+      padding: 18px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .footer-bottom p {
+      font-size: 13px;
+      color: #888;
+    }
+
+    .payment-icons {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .payment-icons span {
+      background-color: #fff;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #333;
+    }
+
+    .payment-icons span.paypal { color: #003087; }
+    .payment-icons span.ebay   { color: #e53238; }
+    .payment-icons span.amex   { background-color: #2e77bc; color: #fff; }
+    .payment-icons span.visa   { color: #1a1f71; }
+    .payment-icons span.disc   { color: #f76f20; }
+    .payment-icons span.mc     { background: linear-gradient(90deg,#eb001b 40%,#f79e1b 60%); color:#fff; }
+
+    /* Scroll to top */
+    .scroll-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #2e9e3e;
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 42px;
+      height: 42px;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      z-index: 999;
+    }
+
+    .scroll-top:hover {
+      background-color: #236b30;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px)  {
+      header {
+        height: auto;
+        min-height: 70px;
+        padding: 12px 20px;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .header-logo img {
+        width: 145px;
+      }
+
+      .header-icons {
+        gap: 20px;
+      }
+
+      .grid-btn {
+        width: 48px;
+        height: 48px;
+      }
+
+      nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+      }
+
+      nav a {
+        font-size: 14px;
+      }
+
+      .banner-area {
+        min-height: 680px;
+        padding-top: 40px;
+      }
+
+      .banner-area .title {
+        font-size: 42px;
+        margin-bottom: 30px;
+      }
+
+      .banner-content .btn-two {
+        top: 12px;
+      }
+
+      .banner-images {
+        height: 360px;
+      }
+
+      .banner-images .main-img {
+        width: min(90vw, 360px);
+        height: auto;
+        margin: 0;
+      }
+
+      .banner-images .bg-shape {
+        width: min(110vw, 700px);
+        height: auto;
+      }
+
+      #news-faq {
+        max-width: none;
+        margin: 0 20px;
+        padding: 60px 0;
+        grid-template-columns: 1fr;
+        gap: 56px;
+      }
+
+      .news-col::before {
+        width: 420px;
+        height: 420px;
+        left: -250px;
+      }
+
+      .blog-post-thumb {
+        width: 100px;
+        height: 90px;
+      }
+
+      .news-item {
+        gap: 16px;
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+      }
+
+      .news-content {
+        min-height: 90px;
+      }
+
+      .news-meta {
+        gap: 8px;
+        font-size: 11px;
+      }
+
+      .news-title {
+        font-size: 16px;
+        white-space: normal;
+      }
+
+      .news-posted {
+        font-size: 12px;
+      }
+
+      .faq-col::before {
+        display: none;
+      }
+
+      #product {
+        padding: 40px 24px;
+      }
+
+      .product-row,
+      .product-row.reverse {
+        flex-direction: column;
+        gap: 30px;
+        padding: 48px 0;
+      }
+
+      .product-img-wrap {
+        flex: 0 0 auto;
+        width: 100%;
+        min-height: 340px;
+      }
+
+      .product-img-wrap::before {
+        width: min(82vw, 460px);
+        height: min(82vw, 460px);
+      }
+
+      .product-img-wrap > img:not(.leaf-decor) {
+        width: min(100%, 400px);
+        max-height: 380px;
+      }
+
+      .product-img-wrap .leaf-decor.leaf-left {
+        left: 4%;
+        max-width: 140px;
+      }
+
+      .product-img-wrap .leaf-decor.leaf-right {
+        right: 4%;
+        max-width: 130px;
+      }
+
+      .product-info,
+      .product-row.reverse .product-info {
+        flex: 0 0 auto;
+        width: 100%;
+        padding: 0 10px;
+        align-items: center;
+        text-align: center;
+      }
+
+      .product-info h2 {
+        font-size: 42px;
+        text-align: center;
+      }
+
+      .product-info .product-strength,
+      .product-info .product-desc {
+        text-align: center;
+      }
+
+      .product-info .product-desc {
+        max-width: 500px;
+      }
+
+      .product-info .product-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .product-cards {
+        width: min(100%, 820px);
+        margin-top: 140px;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 120px 24px;
+      }
+
+      .product-card {
+        padding: 125px 30px 35px;
+        min-height: 360px;
+      }
+
+      .product-card .card-img-wrap {
+        width: 190px;
+        height: 185px;
+        top: -93px;
+      }
+
+      .product-card .card-img-wrap::before {
+        height: 92px;
+      }
+
+      .product-card .card-img-wrap img {
+        max-height: 170px;
+      }
+
+      #features {
+        flex-direction: column;
+        padding: 60px 30px;
+      }
+
+      .features-left {
+        grid-template-columns: 1fr;
+      }
+
+      .features-right {
+        flex: 0 0 auto;
+      }
+
+      .features-right img {
+        width: 280px;
+        height: 280px;
+      }
+
+      .footer-top {
+        flex-direction: column;
+      }
+
+      #formula {
+        padding: 80px 24px;
+      }
+
+      #pricing {
+        padding: 20px 24px 60px;
+      }
+
+      #pricing h2 {
+        font-size: 36px;
+      }
+
+      .pricing-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .pricing-card-wrap {
+        width: min(100%, 360px);
+      }
+
+      .formula-container {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .formula-content h2 {
+        font-size: 38px;
+      }
+
+      .formula-image {
+        justify-self: center;
+      }
+
+      i[class^=flaticon-]:before, i[class*=" flaticon-"]:before {
+          
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <!-- Logo -->
+    <div class="header-logo">
+      <a href="index.html">
+          <img src="suxnix_logo.avif" alt="Suxnix" />
+      </a>
+    </div>
+
+    <!-- Nav -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#features">Features</a>
+      <a href="#product">Product</a>
+      <a href="#ingredient">Ingredient</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#">Shop</a>
+      <a href="#">News</a>
+      <a href="#">Contacts</a>
+    </nav>
+
+    <!-- Icons -->
+    <div class="header-icons">
+
+      <!-- Cart -->
+      <div class="cart-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.4 7h12.8M7 13L5.4 5M9 21a1 1 0 100-2 1 1 0 000 2zm10 0a1 1 0 100-2 1 1 0 000 2z" />
+        </svg>
+        <span class="cart-badge">0</span>
+      </div>
+
+      <!-- Search -->
+      <div class="search-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" />
+        </svg>
+      </div>
+
+      <!-- Grid button -->
+      <button class="grid-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1"/>
+          <rect x="14" y="3" width="7" height="7" rx="1"/>
+          <rect x="3" y="14" width="7" height="7" rx="1"/>
+          <rect x="14" y="14" width="7" height="7" rx="1"/>
+        </svg>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <div id="shopify-section-template--18217805119545__hero_banner_NkNYAK" class="shopify-section">
+    <section class="banner-area" style="--hero-heading-font-size: 48px;  --hero-heading-font-weight: 700;  --hero-caption-font-size: 16px;  --hero-caption-font-weight: 400;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xxl-8 col-xl-7 col-lg-8 col-md-10">
+                    <div class="banner-content text-center">
+                        <p class="banner-caption">.. Increased Energy With SUXNIX ..</p> 
+                        <h2 class="title">Mix Protein Provided Way <br>To Growth</h2>
+                        <a href="" class="btn-two">Shop Now</a>
+                      </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="banner-images text-center"><img src="banner_img01.avif" alt="" class="main-img" width="auto" height="auto">
+                      <img src="banner_round_bg.webp" alt="background shape" class="bg-shape" width="auto" height="auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="banner-shape one">
+          <img src="banner_shape01.avif" alt="shape" width="auto" height="auto">
+        </div>
+        <div class="banner-shape two">
+          <img src="banner_shape02.avif" alt="shape" width="auto" height="auto">
+        </div>
+        <div class="banner-shape three">
+          <img src="banner_shape03.avif" alt="shape" width="auto" height="auto">
+        </div>
+        <div class="banner-shape four">
+          <img src="banner_shape04.avif" alt="shape" width="auto" height="auto" data-wow-delay=".2s" data-wow-duration="2s">
+        </div>
+      </section> 
+    </div>
+
+  <!-- FEATURES SECTION -->
+  <section id="features">
+
+    <div class="features-left">
+
+      <!-- Feature 1: Multi Fruits Flavour -->
+      <div class="feature-item">
+        <div class="icon-wrap">
+          <div class="icon-circle"></div>
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Apple/fruit icon -->
+            <path d="M32 10 C28 4, 20 6, 20 14 C14 14, 10 20, 12 26 C14 34, 22 42, 32 46 C42 42, 50 34, 52 26 C54 20, 50 14, 44 14 C44 6, 36 4, 32 10Z" stroke="#f5c518" stroke-width="2.5" fill="none"/>
+            <path d="M32 10 C32 6, 36 2, 40 4" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            <circle cx="26" cy="22" r="3" stroke="#f5c518" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+        <h4>Multi Fruits Flavour</h4>
+        <p>A thing added to something else in order to complete or enhance it.</p>
+      </div>
+
+      <!-- Feature 2: Flower Formula -->
+      <div class="feature-item">
+        <div class="icon-wrap">
+          <div class="icon-circle"></div>
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Flask/beaker icon -->
+            <path d="M24 10 L24 30 L14 48 C13 50, 14 52, 16 52 L48 52 C50 52, 51 50, 50 48 L40 30 L40 10Z" stroke="#f5c518" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+            <line x1="22" y1="10" x2="42" y2="10" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M20 40 Q32 34, 44 40" stroke="#f5c518" stroke-width="2" fill="none"/>
+            <circle cx="28" cy="44" r="2" fill="#f5c518"/>
+            <circle cx="36" cy="46" r="1.5" fill="#f5c518"/>
+          </svg>
+        </div>
+        <h4>Flower Formula</h4>
+        <p>A thing added to something else in order to complete or enhance it.</p>
+      </div>
+
+      <!-- Feature 3: Fishbone Diagram -->
+      <div class="feature-item">
+        <div class="icon-wrap">
+          <div class="icon-circle"></div>
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Weight/scales icon -->
+            <rect x="20" y="44" width="24" height="8" rx="2" stroke="#f5c518" stroke-width="2.5" fill="none"/>
+            <line x1="32" y1="44" x2="32" y2="20" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="32" cy="18" r="8" stroke="#f5c518" stroke-width="2.5" fill="none"/>
+            <line x1="16" y1="44" x2="48" y2="44" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h4>Fishbone Diagram</h4>
+        <p>A thing added to something else in order to complete or enhance it.</p>
+      </div>
+
+      <!-- Feature 4: 100% Fat Blasting -->
+      <div class="feature-item">
+        <div class="icon-wrap">
+          <div class="icon-circle"></div>
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Trophy/shield icon -->
+            <path d="M20 10 L44 10 L44 32 C44 42, 32 50, 32 50 C32 50, 20 42, 20 32Z" stroke="#f5c518" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+            <line x1="26" y1="54" x2="38" y2="54" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="32" y1="50" x2="32" y2="54" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M27 28 L30 32 L38 22" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h4 class="title">100% Fat Blasting</h4>
+        <p>A thing added to something else in order to complete or enhance it.</p>
+      </div>
+
+    </div>
+
+    <!-- Right side image -->
+    <div class="features-right">
+      <img src="Featers_pic.webp" alt="Green powder supplement with leaves" />
+    </div>
+
+  </section>
+
+  <!-- PRODUCT SECTION -->
+  <section id="product">
+
+    <!-- Product 1: Serious Mass -->
+    <div class="product-row">
+      <div class="product-img-wrap">
+        <img class="leaf-decor leaf-left" src="green_tea.avif" alt="Green Tea" />
+        <img src="C:\Users\Khushi\Desktop\suxnix\product01.webp" alt="Serious Mass" />
+      </div>
+      <div class="product-info">
+        <div class="product-circle"></div>
+        <h2>Seriour Mass</h2>
+        <p class="product-strength">High-strength, 5000IU</p>
+        <p class="product-desc">Vitamin D3 supplements are commonly recommended for people at risk for vitamin D deficiency. Low vitamin D levels cause depression, fatigue, and muscle weakness.</p>
+        <div class="product-actions">
+          <button class="btn-shop">Shop Now</button>
+          <div class="product-price">$89.99 <span class="old-price">$117.99</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2: Protein Whey -->
+    <div class="product-row reverse">
+      <div class="product-img-wrap">
+        <img class="leaf-decor leaf-right" src="Alovira.avif" alt="Aloe Vera" />
+        <img src="C:\Users\Khushi\Desktop\suxnix\product02.webp" alt="Protein Whey" />
+      </div>
+      <div class="product-info">
+        <h2>Protein Whey</h2>
+        <p class="product-strength">High-strength,4000IU</p>
+        <p class="product-desc">Vitamin D3 supplements are commonly recommended for people at risk for vitamin D deficiency. Low vitamin D levels cause depression, fatigue, and muscle weakness.</p>
+        <div class="product-actions">
+          <button class="btn-shop">Shop Now</button>
+          <div class="product-price">$59.99 <span class="old-price">$79.99</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3: Max Mass 3XL -->
+    <div class="product-row">
+      <div class="product-img-wrap">
+        <img class="leaf-decor leaf-left" src="Pudina.avif" alt="Mint" />
+        <img src="C:\Users\Khushi\Desktop\suxnix\product03.webp" alt="Max Mass 3XL" />
+      </div>
+      <div class="product-info">
+        <h2>Max Mass 3XL</h2>
+        <p class="product-strength">High-strength,4000IU</p>
+        <p class="product-desc">Vitamin D3 supplements are commonly recommended for people at risk for vitamin D deficiency. Low vitamin D levels cause depression, fatigue, and muscle weakness.</p>
+        <div class="product-actions">
+          <button class="btn-shop orange">Shop Now</button>
+          <div class="product-price">$69.99 <span class="old-price">$89.99</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Cards Grid -->
+    <div class="product-cards">
+
+      <div class="product-card">
+        <div class="card-img-wrap">
+          <img src="C:\Users\Khushi\Desktop\suxnix\Product0.1.avif" alt="Antiaging And Longevity" />
+          
+        </div>
+        <p class="card-price">Antiaging And Longevity</p>
+        <p class="card-price">Tk 49.99</p>
+        <div class="card-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> <span>(30)</span></div>
+        <div class="card-actions">
+          <button class="btn-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </button>
+          <button class="btn-buynow">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="card-img-wrap">
+          <img src="C:\Users\Khushi\Desktop\suxnix\Product0.2.avif" alt="Box Full Of Muscles"/>
+        </div>
+        <p class="card-price">Box Full Of Muscles</p>
+        <p class="card-price">Tk 85.99</p>
+        <div class="card-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>  <span>(30)</span></div>
+        <div class="card-actions">
+          <button class="btn-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </button>
+          <button class="btn-buynow">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="card-img-wrap">
+          <img src="C:\Users\Khushi\Desktop\suxnix\Product0.3.avif" alt="Protein Powder 2KG" />
+        </div>
+        <p class="card-price">Protein Powder 2KG</p>
+        <p class="card-price">Tk 85.99</p>
+        <div class="card-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>  <span>(30)</span></div>
+        <div class="card-actions">
+          <button class="btn-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </button>
+          <button class="btn-buynow">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="card-img-wrap">
+          <img src="C:\Users\Khushi\Desktop\suxnix\product0.4.avif" alt="Whey Protein Powder"/>
+        </div>
+        <p class="card-price">Whey Protein Powder</p>
+        <p class="card-price">Tk 49.99</p>
+        <div class="card-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half-stroke"></i> <span>(30)</span></div>
+        <div class="card-actions">
+          <button class="btn-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </button>
+          <button class="btn-buynow">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- INGREDIENT SECTION -->
+  <section id="ingredient">
+
+    <!-- Left: Big product image -->
+    <div class="ingredient-left">
+      <img class="ing-shape" src="C:\Users\Khushi\Desktop\suxnix\ingredients_shape.avif" alt="" />
+      <img class="ing-main" src="ingredients_img_.webp" alt="Protein Whey Ingredient" />
+    </div>
+
+    <!-- Right: Title + 4 items -->
+    <div class="ingredient-right">
+      <p class="ingredient-subtitle">.. Increased Energy With Suxnix ..</p>
+      <h2>Suxnix Ingredients</h2>
+
+      <div class="ingredient-grid">
+
+        <!-- Item 1 -->
+        <div class="ingredient-item">
+          <div class="ingredient-hex">
+            <img src="ingredients_item01.avif" alt="Helps You Stick To Your Diet" />
+          </div>
+          <h4>Helps You Stick To Your Diet</h4>
+          <p>A thing added to something else in order to complete or enhance it.</p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="ingredient-item">
+          <div class="ingredient-hex">
+            <img src="ingredients_item02.avif" alt="Only 3G Net Carbs In Every Jar" />
+          </div>
+          <h4>Only 3G Net Carbs In Every Jar</h4>
+          <p>A thing added to something else in order to complete or enhance it.</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="ingredient-item">
+          <div class="ingredient-hex">
+            <img src="ingredients_item03.avif" alt="Ingredients To Fuel Your Body" />
+          </div>
+          <h4>Ingredients To Fuel Your Body</h4>
+          <p>A thing added to something else in order to complete or enhance it.</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="ingredient-item">
+          <div class="ingredient-hex">
+            <img src="ingredients_item04.avif" alt="Clean Ingredients Only" />
+          </div>
+          <h4>Clean Ingredients Only</h4>
+          <p>A thing added to something else in order to complete or enhance it.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FORMULA SECTION -->
+  <section id="formula">
+    <div class="formula-container">
+      <div class="formula-content">
+        <p class="formula-subtitle">.. Suxnix Formula ..</p>
+        <h2>Why We Chose This Formula</h2>
+        <a class="formula-button" href="#pricing">Know More</a>
+      </div>
+      <img class="formula-image" src="formula_img.webp" alt="Suxnix supplement formula with capsules and ingredients" />
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section id="pricing">
+    <h2>Supplement Packages</h2>
+
+    <div class="pricing-cards">
+
+      <!-- Card 1: Basic (no badge) -->
+      <div class="pricing-card-wrap">
+        <div class="pricing-badge-slot"></div>
+        <div class="pricing-card">
+          <p class="bottle-label">1 Bottle Of</p>
+          <p class="brand-name">Suxnix</p>
+          <p class="bottle-sub">(1 X 250 Veggie Caps Bottle)</p>
+          <img class="pricing-img" src="pricing_01.avif" alt="1 Bottle Suxnix" />
+          <div class="price-row">
+            <div class="price-main">$69</div>
+            <div class="price-per">Per<br>Bottle</div>
+          </div>
+          <p class="price-total">($69 TOTAL)</p>
+          <p class="price-save">SAVE 14%</p>
+          <p class="price-shipping">+ Free Shipping</p>
+          <button class="btn-buynow-pricing">BUY NOW<small>365 DAY FULL MONEY BACK GUARANTEE!</small></button>
+        </div>
+      </div>
+
+      <!-- Card 2: Most Popular -->
+      <div class="pricing-card-wrap">
+        <div class="pricing-badge popular-badge">★ Most Popular ★</div>
+        <div class="pricing-card popular">
+          <p class="bottle-label">1 Bottle Of</p>
+          <p class="brand-name">Suxnix</p>
+          <p class="bottle-sub">(1 X 250 Veggie Caps Bottle)</p>
+          <img class="pricing-img" src="pricing_02.avif" alt="2 Bottles Suxnix" />
+          <div class="price-row">
+            <div class="price-main">$69</div>
+            <div class="price-per">Per<br>Bottle</div>
+          </div>
+          <p class="price-total">($69 TOTAL)</p>
+          <p class="price-save">SAVE 14%</p>
+          <p class="price-shipping">+ Free Shipping</p>
+          <button class="btn-buynow-pricing">BUY NOW<small>365 DAY FULL MONEY BACK GUARANTEE!</small></button>
+        </div>
+      </div>
+
+      <!-- Card 3: Best Value -->
+      <div class="pricing-card-wrap">
+        <div class="pricing-badge best-badge">✓ Best Value</div>
+        <div class="pricing-card best">
+          <p class="bottle-label">1 Bottle Of</p>
+          <p class="brand-name">Suxnix</p>
+          <p class="bottle-sub">(1 X 250 Veggie Caps Bottle)</p>
+          <img class="pricing-img" src="pricing_03.avif" alt="3 Bottles Suxnix" />
+          <div class="price-row">
+            <div class="price-main">$69</div>
+            <div class="price-per">Per<br>Bottle</div>
+          </div>
+          <p class="price-total">($69 TOTAL)</p>
+          <p class="price-save">SAVE 14%</p>
+          <p class="price-shipping">+ Free Shipping</p>
+          <button class="btn-buynow-pricing">BUY NOW<small>365 DAY FULL MONEY BACK GUARANTEE!</small></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <!-- NEWS & FAQ SECTION -->
+  <section id="news-faq">
+
+
+
+    
+    <!-- LEFT: Latest News -->
+    <div class="news-col">
+      <p class="news-subtitle">.. Suxnix News ..</p>
+      <h2>Latest News</h2>
+
+      <div class="news-item">
+        <a href="news-article.html">
+                  <div class="blog-post-thumb" style="background-image: url(blog_thumb03.avif)"></div>
+                </a>
+        <div class="news-content">
+          <div class="news-topline">
+            <p class="news-category">business</p>
+            <div class="news-meta">
+              <span><i class="fa-regular fa-clock"></i> January 16, 2025</span>
+            </div>
+          </div>
+          <p class="news-title">Laboris nisi ut aliquip ex ea commod...</p>
+          <div class="news-bottomline">
+            <p class="news-posted">Posted by - <a href="#">Web Developer</a></p>
+            <div class="news-meta">
+              <span><i class="fa-regular fa-envelope"></i> 0</span>
+              <span><i class="fa-regular fa-eye"></i> k</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <a href="/blogs/news/adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore">
+                  <div class="blog-post-thumb" style="background-image: url(blog_thumb02.avif)"></div>
+                </a>
+        <div class="news-content">
+          <div class="news-topline">
+            <p class="news-category">business</p>
+            <div class="news-meta">
+              <span><i class="fa-regular fa-clock"></i> January 16, 2025</span>
+            </div>
+          </div>
+          <p class="news-title">Adipisicing elit sed do eiusmod temp...</p>
+          <div class="news-bottomline">
+            <p class="news-posted">Posted by - <a href="#">Web Developer</a></p>
+            <div class="news-meta">
+              <span><i class="fa-regular fa-envelope"></i> 0</span>
+              <span><i class="fa-regular fa-eye"></i> k</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <a href="blogsnewsadipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore">
+                  <div class="blog-post-thumb" style="background-image: url(blog_thumb01.avif)"></div>
+                </a>
+        <div class="news-content">
+          <div class="news-topline">
+            <p class="news-category">desgin</p>
+            <div class="news-meta">
+              <span><i class="fa-regular fa-clock"></i> January 16, 2025</span>
+            </div>
+          </div>
+          <p class="news-title">Lorem ipsum dolor sit amet consecte...</p>
+          <div class="news-bottomline">
+            <p class="news-posted">Posted by - <a href="#">Web Developer</a></p>
+            <div class="news-meta">
+              <span><i class="fa-regular fa-envelope"></i> 0</span>
+              <span><i class="fa-regular fa-eye"></i> k</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: FAQ -->
+    <div class="faq-col">
+      <p class="faq-subtitle">.. Common Questions ..</p>
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-num">01.</span>
+          <span class="faq-text">Suxnix Ingredients Provides A Searchable ?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <p class="faq-answer">There are many variations of passages of lorem ipsum that available but the majority have alteration in some form by injected humour. There are many variations of passages.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-num">02.</span>
+          <span class="faq-text">How To Edit Suxnix Themes ?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <p class="faq-answer">There are many variations of passages of lorem ipsum that available but the majority have alteration in some form by injected humour. There are many variations of passages.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-num">03.</span>
+          <span class="faq-text">Suxnix App Is A Powerful Application ?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <p class="faq-answer">There are many variations of passages of lorem ipsum that available but the majority have alteration in some form by injected humour. There are many variations of passages.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-num">04.</span>
+          <span class="faq-text">Latest Version Thorough Suxnix Powerful ?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <p class="faq-answer">There are many variations of passages of lorem ipsum that available but the majority have alteration in some form by injected humour. There are many variations of passages.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-num">05.</span>
+          <span class="faq-text">How To Track My Order ?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <p class="faq-answer">There are many variations of passages of lorem ipsum that available but the majority have alteration in some form by injected humour. There are many variations of passages.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(function(question) {
+      question.addEventListener('click', function() {
+        const currentItem = this.parentElement;
+        const isOpen = currentItem.classList.contains('open');
+
+        // Sab band karo
+        document.querySelectorAll('.faq-item').forEach(function(item) {
+          item.classList.remove('open');
+        });
+
+        // Agar pehle band tha to open karo
+        if (!isOpen) {
+          currentItem.classList.add('open');
+        }
+      });
+    });
+  </script>
+
+  <footer>
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="header-logo">
+      <a href="index.html">
+        <img src="C:\Users\Khushi\Desktop\suxnix\white_logo_footer.avif" alt="Suxnix" />
+      </a>
+    </div>
+        <p>Making beauty especially relating complot especial common questions tend to recur through posts or queries standards vary orem donor command tei.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- About Us -->
+      <div class="footer-col">
+        <h4>About Us</h4>
+        <ul>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Product</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Blog Post</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>4140 Parker Rd. Allentown, New Mexico 31134</p>
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+          <span>+1 31-6555-0116</span>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+          Suxnix@example.com
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fa-solid fa-globe"></i></div>
+          www.suxnixdomain.com
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p style="color:#ffffff; font-family:'Roboto', sans-serif;font-size:16px;">Copyright © 2025 Suxnix All Rights Reserved.</p>
+      <img src="footer_pay_images.avif" alt="Payment Methods" style="height:30px;" />
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" onclick="window.scrollTo({top:0, behavior:'smooth'})"></button>
+
+</body>
+</html>
